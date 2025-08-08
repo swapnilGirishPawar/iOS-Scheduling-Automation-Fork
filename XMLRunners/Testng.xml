@@ -1,0 +1,16 @@
+<suite name="ParallelExecution" >
+    <parameter name="environment" value="local"/>
+    <parameter name="platform" value="iOS"/>
+    <parameter name="iOSDeviceName" value="iPhone 16 Plus"/>
+    <parameter name="iOSDeviceVersion" value="18.0"/>
+    <parameter name="androidDeviceName" value="8aa5ba96"/>
+    <parameter name="appPath" value=""/>
+    <parameter name="app" value="setmore"/>
+    <test name="Setmore Automation Local Execution">
+        <classes>
+            <class name="BaseClass.Hooks"/>
+            <!-- Do Not Push any classes in this file, it is only for local execution. And remove while pushing to remote. PR won't get merged if this file is present. -->
+            <class name="TestSuite."/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,22 @@
+<suite name="ParallelExecution" >
+    <parameter name="environment" value="cloud"/>
+    <parameter name="platform" value="Android"/>
+    <parameter name="iOSDeviceName" value=""/>
+    <parameter name="iOSDeviceVersion" value=""/>
+    <parameter name="androidDeviceName" value="Pixel 8"/>
+    <parameter name="appPath" value="lt://APP10160511001741786259535593"/>
+    <parameter name="app" value="setmore"/>
+    <test name="Setmore Automation Cloud Execution">
+        <classes>
+            <class name="BaseClass.Hooks"/>
+            <class name="TestSuite.Login.SignUpTests"/>
+            <class name="TestSuite.Login.LoginTests"/>
+            <class name="TestSuite.Settings.IntegrationsTests"/>
+            <class name="TestSuite.Settings.ReferFriendTests"/>
+            <class name="TestSuite.Calendar.ClassAppointmentCRUDTests"/>
+            <class name="TestSuite.Calendar.AppointmentCRUDTests"/>
+            <class name="TestSuite.Calendar.GlobalPlusTests"/>
+        </classes>
+    </test>
+</suite>
+

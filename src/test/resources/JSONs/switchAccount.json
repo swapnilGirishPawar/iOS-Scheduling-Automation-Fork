@@ -1,0 +1,13 @@
+{
+  "accounts": [
+    {
+      "parentAccount": "gordon.logan@mailinator.com",
+      "password": "test123123",
+      "subAccounts": [
+        "mv@maildrop.cc",
+        "mz@maildrop.cc",
+        "mn@maildrop.cc"
+      ]
+    }
+  ]
+}

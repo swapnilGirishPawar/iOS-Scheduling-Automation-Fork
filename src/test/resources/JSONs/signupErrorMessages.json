@@ -1,0 +1,20 @@
+{
+  "iOS": {
+    "Wrong Email": "Please enter a valid email address",
+    "Empty Email": "This field is required",
+    "Empty Name": "This field is required",
+    "Empty Password": "This field is required",
+    "Password Length": "Password should have minimum of 8 characters",
+    "Password numbers only": "Password should contain letters and numbers",
+    "Password letters only": "Password should contain letters and numbers"
+  },
+  "Android": {
+    "Wrong Email": "Enter a valid email address",
+    "Empty Email": "Email address required",
+    "Empty Name": "Full name required",
+    "Empty Password": "Password required",
+    "Password Length": "Password should have minimum of 8 characters",
+    "Password numbers only": "Password must contain letters and numbers.",
+    "Password letters only": "Password must contain letters and numbers."
+  }
+}

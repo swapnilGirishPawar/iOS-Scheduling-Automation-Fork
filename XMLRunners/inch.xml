@@ -1,0 +1,27 @@
+<suite name="ParallelExecution" >
+    <parameter name="environment" value="local"/>
+    <parameter name="platform" value="iOS"/>
+    <parameter name="iOSDeviceName" value="iPhone 16 Plus"/>
+    <parameter name="iOSDeviceVersion" value="18.0"/>
+    <parameter name="androidDeviceName" value="RZ8R21ETCTT"/>
+    <parameter name="appPath" value=""/>
+    <parameter name="app" value="inch"/>
+    <test name="Smoke Testing - inch">
+        <classes>
+            <class name="BaseClass.Hooks"/>
+            <class name="TestSuite.Login.LoginTests"/>
+            <class name="TestSuite.Calendar.ClassAppointmentCRUDTests"/>
+            <class name="TestSuite.Calendar.AppointmentCRUDTests"/>
+            <class name="TestSuite.Contacts.StaffCRUDTests"/>
+            <class name="TestSuite.Contacts.CustomerCRUDTests"/>
+            <class name="TestSuite.Settings.IntegrationsTests"/>
+            <class name="TestSuite.Settings.ReferFriendTests"/>
+            <class name="TestSuite.Settings.GrowYourBrandTests"/>
+            <class name="TestSuite.Settings.BookingPageTests"/>
+            <class name="TestSuite.Settings.ReviewsTests"/>
+            <class name="TestSuite.Settings.NotificationsTests"/>
+            <class name="TestSuite.Settings.SettingsTests"/>
+        </classes>
+    </test>
+</suite>
+

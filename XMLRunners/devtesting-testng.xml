@@ -1,0 +1,24 @@
+<suite name="ParallelExecution" parallel="false" preserve-order="true">
+    <parameter name="environment" value="local"/>
+    <parameter name="platform" value="iOS"/>
+    <parameter name="iOSDeviceName" value="iPhone 16 Plus"/>
+    <parameter name="iOSDeviceVersion" value="18.0"/>
+    <parameter name="androidDeviceName" value="8aa5ba96"/>
+    <parameter name="appPath" value=""/>
+    <parameter name="app" value="setmore"/>
+    <test name="Setmore Automation Local Execution for DEV Testing">
+        <groups>
+            <run>
+                <include name="developer"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="BaseClass.Hooks"/>
+<!--            <class name="TestSuite.Login.LoginTests"/>-->
+            <class name="TestSuite.Calendar.AppointmentCRUDTests"/>
+            <class name="TestSuite.Calendar.ClassAppointmentCRUDTests"/>
+            <class name="TestSuite.Calendar.EventCRUDTests"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,40 @@
+<suite name="ParallelExecution" >
+    <parameter name="environment" value="local"/>
+    <parameter name="platform" value="iOS"/>
+    <parameter name="iOSDeviceName" value="iPhone 16 Plus"/>
+    <parameter name="iOSDeviceVersion" value="18.0"/>
+    <parameter name="androidDeviceName" value="RZ8R21ETCTT"/>
+    <parameter name="appPath" value=""/>
+    <parameter name="app" value="setmore"/>
+    <test name="Regression Testing - Setmore">
+        <classes>
+            <class name="BaseClass.Hooks"/>
+            <class name="TestSuite.Login.SignUpTests"/>
+            <class name="TestSuite.Login.LoginTests"/>
+            <class name="TestSuite.Calendar.CalendarPreferenceTests"/>
+            <class name="TestSuite.Calendar.ClassAppointmentCRUDTests"/>
+            <class name="TestSuite.Calendar.AppointmentCRUDTests"/>
+            <class name="TestSuite.Calendar.GlobalPlusTests"/>
+            <class name="TestSuite.Calendar.HamburgerMenuTests"/>
+            <class name="TestSuite.Calendar.AppointmentRTMTests"/>
+            <class name="TestSuite.Calendar.ClassAppointmentRTMTests"/>
+            <class name="TestSuite.Calendar.TakePaymentTest"/>
+            <class name="TestSuite.Regressions.RealTimeSyncTests.OffHoursBooking_RTM"/>
+            <class name="TestSuite.Regressions.RealTimeSyncTests.DoubleBooking_RTM"/>
+            <class name="TestSuite.Contacts.ContactsTimeOffTests"/>
+            <class name="TestSuite.Contacts.StaffCRUDTests"/>
+            <class name="TestSuite.Contacts.CustomerCRUDTests"/>
+            <class name="RegressionSuite.SmallPlusButton"/>
+            <class name="TestSuite.Contacts.ImportContactsTests"/>
+            <class name="TestSuite.Contacts.ContactsWorkingHoursTests"/>
+            <class name="TestSuite.Settings.IntegrationsTests"/>
+            <class name="TestSuite.Settings.ReferFriendTests"/>
+            <class name="TestSuite.Settings.GrowYourBrandTests"/>
+            <class name="TestSuite.Settings.BookingPageTests"/>
+            <class name="TestSuite.Settings.ReviewsTests"/>
+            <class name="TestSuite.Settings.NotificationsTests"/>
+            <class name="TestSuite.Settings.SettingsTests"/>
+        </classes>
+    </test>
+</suite>
+

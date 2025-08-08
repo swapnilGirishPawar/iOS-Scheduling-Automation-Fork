@@ -1,0 +1,26 @@
+<suite name="ParallelExecution" >
+    <parameter name="environment" value="local"/>
+    <parameter name="platform" value="iOS"/>
+    <parameter name="iOSDeviceName" value="iPhone 15 Plus"/>
+    <parameter name="iOSDeviceVersion" value="17.2"/>
+    <parameter name="androidDeviceName" value="8aa5ba96"/>
+    <parameter name="appPath" value=""/>
+    <parameter name="app" value="setmore"/>
+    <test name="Setmore Automation Local Execution for Webviews Testing">
+        <groups>
+            <run>
+                <include name="webviews"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="BaseClass.Hooks"/>
+            <class name="TestSuite.Settings.NotificationsTests"/>
+            <class name="TestSuite.Settings.ReferFriendTests"/>
+            <class name="TestSuite.Settings.GrowYourBrandTests"/>
+            <class name="TestSuite.Settings.BookingPageTests"/>
+            <class name="TestSuite.Settings.IntegrationsTests"/>
+            <class name="TestSuite.Settings.ReviewsTests"/>
+        </classes>
+    </test>
+</suite>
